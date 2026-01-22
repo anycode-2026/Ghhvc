@@ -1,0 +1,7 @@
+{
+  "name": "DubMaster AI",
+  "description": "Professional video voice translation and dubbing app. Upload videos, select any language, and generate high-quality AI-dubbed versions instantly.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
